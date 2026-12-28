@@ -5,7 +5,8 @@ Example README.md content
 A personal webpage that introduces me, my education, and my skills.
 
 ## Student Information
-- **Student Name:** muqaddas
+- **Student Name:** muqaddas shoukat
+- 
 - **Registration No:** 2650008
 - **Course:** Application of ICT Lab (CS181L)
 
